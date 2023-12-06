@@ -1,6 +1,6 @@
 ## Publish a new version of a library to the vcpkg registry
 
-- Make sure that the library sources have been committed to Git and pushed.
+- Make sure that the library sources have been committed and pushed to GitHub.
 - still in the library source folder, execute `git log` to get the latest ref, and copy it. This is the revision we want to use.
 
 - in `ports/library-name/portfile.cmake`, paste the ref into the `REF` attribute. Later on, we will update the `SHA512` value, leave it as-is for now, or clear it to 0. Save the file.
