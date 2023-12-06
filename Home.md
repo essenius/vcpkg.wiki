@@ -1,4 +1,4 @@
-## Publish a new version of a library
+## Publish a new version of a library to the vcpkg registry
 
 - Make sure that the library sources have been committed to Git and pushed.
 - still in the library source folder, execute `git log` to get the latest ref, and copy it. This is the revision we want to use.
