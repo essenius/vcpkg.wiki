@@ -55,7 +55,7 @@ vcpkg_from_github(
 }
 ```
 
-- In the temporary folder, run `vcpkg install --overlay-ports=..\vcpkg\ports` (assuming that the temp folder is a sibling of the `vcpkg` folder). That should result in an error message that the hash is wrong. Copy the value of the actual hash. The `--overlay-ports` option tells `vcpkg` to use the local definition of the ports rather than grabbing them from GitHub (this is why we don't need the baseline yet).
+- In the temporary folder, run `vcpkg install --overlay-ports=..\vcpkg\ports` (assuming that the temp folder is a sibling of the `vcpkg` folder). That should result in an error message that the hash is wrong. The `--overlay-ports` option tells `vcpkg` to use the local definition of the ports rather than grabbing them from GitHub (this is why we don't need the baseline yet). Copy the value of the actual hash. 
 
 - Paste the hash into the `SHA512` property of `portfile.cmake` (without quotes) that we updated earlier. Save the file.
 
