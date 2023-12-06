@@ -80,7 +80,7 @@ vcpkg_from_github(
 ```
 - Commit `vcpkg` again, and push it to remote.
 
-- Execute a `git log` in the `vcpkg` folder and copy the ref. Paste it into the `baseline` attribute of the vcpkg registry in `vcpkg-configuration.json` in the temp folder (quotes needed).
+- Execute a `git log` in the `vcpkg` folder and copy the ref. Paste it into the `baseline` attribute of the vcpkg registry in `vcpkg-configuration.json` in the temp folder (quotes needed), and save the file.
 
 - Go back to the temp folder and execute `vcpkg install`. This should now try and download the registry data from GitHub, and succeed as well.
 
