@@ -8,7 +8,7 @@
 ```
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
-    REPO essenius/RepoName
+    REPO essenius/LibraryName
     REF "7e7f9fb9c10741fc4f41f79d732831b4656f3317"
     SHA512 0
     HEAD_REF main
