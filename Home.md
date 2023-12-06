@@ -1,5 +1,3 @@
-## How to add a library
-
 ## Publish a new version of a library
 
 - Make sure that the library sources have been committed to Git and pushed.
