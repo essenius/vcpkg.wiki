@@ -20,7 +20,7 @@ vcpkg_from_github(
 ```
 ### Option B: use tag
 
-- still in the library folder, execute `git tag "v0.1.0" -m "version 0.1.0"` and `git push origin v0.1.0`.
+- still in the library folder, execute `git tag -a "v0.1.0" -m "version 0.1.0"` and `git push origin v0.1.0`.
 
 - in `ports/library-name/portfile.cmake`, paste the tag into the `REF` attribute. Save the file.
 
