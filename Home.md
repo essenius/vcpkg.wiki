@@ -33,6 +33,14 @@ vcpkg_from_github(
     HEAD_REF main
 )
 ```
+
+## Update vcpkg.json
+- update the current version in `ports/library-name/vcpkg.json`
+
+```
+"version": "0.1.0",
+```
+
 ## Update baseline.json
  
 - Update the current version in `baseline.json`
